@@ -1,12 +1,12 @@
-b5274250c0c9a640665bd78129b676d6aeaca3d9fe830684ada726fa24d6d1fa9ad1a0a7c09be195210f03de72f053f4c73b21a745410bad60d148bc7ccb710b
+bd32d01a5577d80086773ebff5fe5bebd6899392b215111f8eab71f054d5f51c5bc407b3d653324d54fc7175bba4a0ee2f77d23adb2dd08c59d664cbffb6b52c
 {
  "producto": "homyleaf-wt32-sc01-plus",
- "version": "16.8",
- "archivo": "homyleaf-16.8.bin",
- "tam": 1816496,
- "sha256": "d121005217a2c509df817142b9aba6d19238f85d459cde6bc9eb34c5a51c8f85",
+ "version": "16.9",
+ "archivo": "homyleaf-16.9.bin",
+ "tam": 1817296,
+ "sha256": "e98eda2b58fb1fba48b499b3606b52bcee6a782481588ca90427b8ada4c29486",
  "cambios": [
-  "Historial por minuto en la microSD",
-  "Logo y marca HomyLeaf en la ventana de actualizacion"
+  "Nuevo cultivo: lechuga",
+  "Sin tarjeta conserva el cultivo elegido"
  ]
 }
