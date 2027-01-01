@@ -1,0 +1,12 @@
+e6aae20dab4802b3bbe74b86bc06a19dae56a6e209362e4d100a98b9968c6646c4800e788d142175987694c20a93773af1b29d5f76b6f873a30f642976fd5c9a
+{
+ "producto": "homyleaf-wt32-sc01-plus",
+ "version": "16.4",
+ "archivo": "homyleaf-16.4.bin",
+ "tam": 1812816,
+ "sha256": "0c838fd20dd45b83e7e786177d1805a3419ebb901a40e729a8740a8674ce398c",
+ "cambios": [
+  "Muestra la version en la pantalla de bienvenida",
+  "Actualizar vuelve a Inicio a los 15 segundos"
+ ]
+}
